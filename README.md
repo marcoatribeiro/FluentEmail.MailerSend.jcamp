@@ -8,7 +8,14 @@ This library enables you to use [Mailersend](https://www.mailersend.com/) as a s
 
 Install from NuGet
 
-    PM> Install-Package FluentEmail.MailerSend
+    PM> Install-Package jcamp.FluentEmail.MailerSend
+
+## Compatibility
+
+| jcamp.FluentEmail.MailerSend | jcamp.FluentEmail |
+|---|---|
+| 2.x | 5.x (strong-named assemblies) |
+| 1.x | 3.x / 4.x |
 
 ## Basic Usage
 
